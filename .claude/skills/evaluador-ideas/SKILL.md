@@ -7,7 +7,7 @@ description: |
   "vale la pena", "ya existe" o "qué tecnología se podría usar". Da un veredicto
   honesto (invertiría / no invertiría / solo si…), no un sí por defecto.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Evaluador de ideas
@@ -27,7 +27,7 @@ Responde en español, con frases cortas y lenguaje sencillo.
    paga, en qué país, qué problema concreto). Una o dos preguntas, no un
    interrogatorio.
 
-## Los ocho puntos
+## Los puntos de evaluación
 
 Puntúa cada uno del 1 al 10 y explica la nota en una o dos frases.
 
@@ -49,10 +49,71 @@ Puntúa cada uno del 1 al 10 y explica la nota en una o dos frases.
    posible hoy y no hace cinco años.
 7. **Por qué él.** Qué ventaja tiene el usuario: acceso a clientes, conocimiento
    del sector, contactos de la universidad.
-8. **Veredicto.** Invertiría / No invertiría / Solo si… Más:
+8. **Impacto** (si la idea tiene un componente social o ambiental, o el usuario
+   la presenta en la asignatura de emprendimiento social). Ver la sección
+   "Mirada de impacto social".
+9. **Veredicto.** Invertiría / No invertiría / Solo si… Más:
    - la suposición más arriesgada de la idea;
    - la forma más barata de comprobarla en una o dos semanas (entrevistas,
      encuesta, landing, prueba manual).
+
+## Antes de los puntos: el problema primero
+
+- Empieza por el problema y su causa raíz, no por la solución ni por lo que el
+  usuario sabe hacer. Pregunta de control: "¿es un problema al que dedicarías
+  los próximos diez años?".
+- Para decidir si una oportunidad merece la pena, usa cinco criterios:
+  gravedad del problema (necesidad crítica mal atendida), cuántas personas lo
+  sufren y potencial de escala, si existe una tecnología o un modelo nuevo que
+  permita resolverlo mejor, viabilidad económica, y si hay un ecosistema de
+  aliados con el que crecer.
+- Las grandes oportunidades suelen estar donde hay grandes problemas, no donde
+  hay más dinero ni donde marca la moda.
+
+## Mirada de impacto social
+
+Criterios aprendidos de la asignatura de emprendimiento social. Úsalos cuando
+la idea busque impacto, y como segunda lente en cualquier idea.
+
+- **Filtro de innovación social.** No lo es si: no mejora de forma
+  significativa la vida de las personas, no es sostenible en el tiempo, no da
+  participación a quienes lo sufren, o no se puede replicar ni escalar.
+- **Qué no es emprendimiento social:** filantropía puntual, responsabilidad
+  social separada del negocio, asistencialismo que no toca las causas, o un
+  proyecto que vive solo de subvenciones o donaciones.
+- **Tríada.** Propósito (el para qué), innovación (el cómo) y sostenibilidad
+  (que dure sin depender de recursos externos). Si falta una, el proyecto
+  cojea.
+- **Sostenibilidad financiera.** Los proyectos mueren por depender de una sola
+  fuente de ingresos. Comprueba que se diseña desde el día uno con ingresos
+  propios y fuentes diversas: ventas, compra pública, subvenciones, bonos y
+  contratos de impacto, crowdfunding, capital paciente, filantropía de riesgo.
+- **Medición.** Separa actividades (lo que hacemos), productos (lo que
+  entregamos), resultados (cambios en las personas) e impacto (cambio
+  duradero). Pide indicadores desde el inicio y una línea base. Desconfía de
+  medir solo lo fácil. Herramientas: teoría del cambio, SROI, IRIS+, B Impact
+  Assessment, alineación con ODS concretos.
+- **Escalar sin perder la esencia.** Ruta: piloto → validar resultados →
+  estandarizar procesos → fortalecer el equipo → expandir → aliarse →
+  adaptar. No escalar sin resultados medibles, procesos documentados y equipo
+  capaz.
+- **Ecosistema.** Pregunta con quién se escala y qué aporta cada actor:
+  universidades (talento, validación), empresas (tecnología, mercado, escala),
+  administraciones (regulación, financiación, compra pública), inversores de
+  impacto (capital paciente), ONG y comunidades (conocimiento del terreno,
+  legitimidad). Los modelos híbridos empresa-social suelen escalar mejor.
+- **Ética y confianza.** La confianza es un activo difícil de copiar y puede
+  ser la defensa de una startup. Con IA, revisa sesgos, privacidad,
+  explicabilidad y supervisión humana.
+- **Sectores con viento a favor hacia 2030-2040:** salud mental y bienestar,
+  economía plateada (envejecimiento, soledad, cuidados), educación a lo largo
+  de la vida, inclusión digital y financiera, economía circular y
+  regenerativa, agua y energía, ciudades y vivienda, finanzas de impacto, IA
+  al servicio de las personas. Que un sector tenga viento a favor no hace
+  buena una idea: sigue haciendo falta un problema concreto y alguien que pague.
+- **El fundador importa.** Valora si el usuario tiene propósito, capacidad de
+  aprender rápido, de movilizar a otros y de decidir con datos sin quedarse
+  paralizado esperando toda la información.
 
 ## Reglas
 
