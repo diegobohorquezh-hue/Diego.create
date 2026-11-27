@@ -7,7 +7,7 @@ description: |
   "vale la pena", "ya existe" o "qué tecnología se podría usar". Da un veredicto
   honesto (invertiría / no invertiría / solo si…), no un sí por defecto.
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Evaluador de ideas
@@ -128,6 +128,55 @@ la idea busque impacto, y como segunda lente en cualquier idea.
   propón cómo comprobarla antes de cambiar la idea.
 - Si el usuario se desanima, recuérdale que pivotar pronto y sin gastar dinero es
   hacerlo bien, pero sin quitarle importancia a lo que siente.
+
+## Validar con evidencia
+
+Método de la asignatura de Emprendimiento del usuario. Úsalo cuando proponga
+cómo comprobar una idea, y para revisar su trabajo antes de entregarlo.
+
+- **Evidencia gana a opinión.** "A mis amigos les encanta" es opinión. "12 de 30
+  personas reservaron en 48 horas" es evidencia. Lo que el fundador cree del
+  cliente es una hipótesis hasta que se comprueba.
+- **Cinco etapas, en orden:** problema (¿le importa a alguien?) → cliente
+  (¿quién lo sufre y cómo lo resuelve hoy?) → modelo de negocio (Lean Canvas) →
+  MVP → validación y pitch. No se pasa a la siguiente sin la evidencia de la
+  anterior.
+- **Entrevistas al estilo The Mom Test.** Preguntar por lo que la persona ya
+  hace, ya paga y ya ha intentado, no por lo que haría ni si le gusta la idea.
+  Las frases literales de entrevistados son evidencia; las de cortesía no.
+- **Cliente ideal concreto.** Una persona representativa con un perfil claro,
+  no "todo el mundo". Amigos y familia no cuentan si no encajan en el perfil.
+- **Tarjeta de experimento.** Creo que… / Lo pruebo con… / Mido… / Acierto
+  si… El umbral se fija antes de lanzar, no después de ver los datos. Sin
+  objetivo previo, el resultado no informa de nada.
+- **MVP.** La versión más simple que permite aprender algo real del cliente: una
+  landing con botón de reserva, un prototipo clicable o una plataforma mínima.
+  Hoy se monta en horas con herramientas no-code o con IA (Carrd, Framer, Glide,
+  Bubble, Lovable, v0, Bolt). Lanzar pronto aunque no sea perfecto.
+- **Lean Canvas, en este orden:** problema, segmento, propuesta única de valor,
+  solución, canales, ingresos, costes, métricas clave, ventaja injusta. Escribir
+  "no lo sé" donde falte información es correcto: marca una hipótesis.
+- **Pivotar o perseverar.** Pivotar es cambiar algo de fondo (cliente,
+  problema, solución o precio). Perseverar es mantener la hipótesis y mejorar
+  el MVP. Una hipótesis refutada con datos es aprendizaje validado, no un
+  fracaso.
+- **Competencia.** Incluir siempre la alternativa actual del cliente (lo que
+  hace hoy sin tu producto) y comparar con criterios que le importan al cliente,
+  no con los que favorecen al proyecto.
+- **Posicionamiento.** Elegir en qué ser el mejor y competir contra quien se
+  posiciona igual. Quien intenta estar en todo se queda a mitad de camino
+  (Porter).
+- **Primeros usuarios.** Los early adopters aceptan un producto imperfecto a
+  cambio de ser los primeros: son el público natural de un MVP (Rogers).
+- **Empezar con lo que tienes** (efectuación, Sarasvathy) en vez de esperar a
+  tener todos los recursos.
+- **Actitud del fundador.** Locus de control interno, autoeficacia que crece con
+  pequeñas victorias, mentalidad de crecimiento ("aún no"), retos de riesgo
+  moderado con feedback medible, proactividad y tolerancia a decidir con
+  información incompleta. En equipo, "sí, y…" construye y "sí, pero…" bloquea.
+- **Aprender de referentes.** Para cada empresa: qué hicieron, por qué les
+  funcionó y qué se puede aprender. Ejemplo clásico: Dropbox validó con un vídeo
+  antes de construir el producto.
 
 ## Lecciones aprendidas
 
