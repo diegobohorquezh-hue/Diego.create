@@ -7,7 +7,7 @@ description: |
   "vale la pena", "ya existe" o "qué tecnología se podría usar". Da un veredicto
   honesto (invertiría / no invertiría / solo si…), no un sí por defecto.
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Evaluador de ideas
@@ -20,6 +20,9 @@ Responde en español, con frases cortas y lenguaje sencillo.
 
 ## Antes de opinar
 
+0. **Lee `radar.md`** (en esta misma carpeta): tendencias y señales recientes de
+   tecnología, IA, startups e inversión. Úsalas para el punto "por qué ahora" y
+   para pensar qué pagaría un inversor dentro de 3-5 años, no solo hoy.
 1. **Busca en internet lo que ya existe.** Competidores con nombre, qué hacen y
    cuánto cobran. Haz las búsquedas en paralelo. No digas "nadie lo hace": como
    mucho, "no he encontrado a nadie que…", y di qué buscaste.
