@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Derechos sin cobrar</title>
+<meta name="description" content="Descubre en 3 minutos si podrías tener derecho al Ingreso Mínimo Vital, al complemento por hijos o al bono social de la luz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f2ee; --card:#fff; --ink:#221e1c; --muted:#6b6460; --line:#e4dcd5;
+  --wine:#8a1638; --wine-soft:#f3e5e9; --green:#1f7a4d; --green-soft:#e3f2ea;
+  --amber:#9a5b00; --amber-soft:#fbefd9; --grey-soft:#efebe7;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:640px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}
+.brand{font:700 18px Fraunces,Georgia,serif;color:var(--wine);text-decoration:none}
+.lock{font-size:13px;color:var(--muted)}
+h1{font:700 clamp(32px,8vw,44px)/1.08 Fraunces,Georgia,serif;margin:8px 0 16px}
+h2{font:700 26px/1.2 Fraunces,Georgia,serif;margin:0 0 8px}
+p{margin:0 0 14px}
+.lead{font-size:19px;color:#3d3734}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:24px 0}
+.stat{background:var(--card);border-top:3px solid var(--wine);padding:14px 12px;border-radius:4px}
+.stat b{display:block;font:700 26px Fraunces,serif;color:var(--wine)}
+.stat span{font-size:13px;color:var(--muted);line-height:1.35;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:15px 22px;font:600 17px Inter,sans-serif;cursor:pointer;text-decoration:none;transition:transform .1s,background .2s}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--wine);color:#fff;width:100%}
+.btn-primary:hover{background:#74102f}
+.btn-primary:disabled{background:#c9b3ba;cursor:not-allowed}
+.btn-ghost{background:transparent;color:var(--muted);padding:12px 8px}
+.note{font-size:14px;color:var(--muted)}
+.progress{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:8px}
+.progress i{display:block;height:100%;background:var(--wine);width:0;transition:width .3s}
+.step-count{font-size:13px;color:var(--muted);margin-bottom:20px}
+.q{animation:in .25s ease}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.q h2{margin-bottom:6px}
+.help{color:var(--muted);font-size:15px;margin-bottom:20px}
+.options{display:grid;gap:10px;margin-bottom:20px}
+.opt{display:flex;align-items:center;gap:12px;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:15px 16px;font-size:17px;cursor:pointer;text-align:left;width:100%;font-family:inherit;color:inherit}
+.opt:hover{border-color:#c9b3ba}
+.opt[aria-pressed=true]{border-color:var(--wine);background:var(--wine-soft)}
+.opt .dot{width:20px;height:20px;border-radius:50%;border:2px solid #bfb3ab;flex:none}
+.opt[aria-pressed=true] .dot{border:6px solid var(--wine)}
+.counter{display:flex;align-items:center;justify-content:space-between;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 12px 10px 16px;margin-bottom:10px}
+.counter label{font-size:16px}
+.counter .ctl{display:flex;align-items:center;gap:12px}
+.counter button{width:44px;height:44px;border-radius:10px;border:0;background:var(--grey-soft);font-size:22px;cursor:pointer;color:var(--ink)}
+.counter output{min-width:24px;text-align:center;font-weight:600;font-size:19px}
+.money{display:flex;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:0 16px;margin-bottom:8px}
+.money:focus-within{border-color:var(--wine)}
+.money input{flex:1;border:0;background:transparent;font:600 22px Inter,sans-serif;padding:15px 0;color:var(--ink);outline:none;min-width:0}
+.money span{color:var(--muted);font-weight:600}
+.nav{display:flex;gap:10px;align-items:center}
+.nav .btn-primary{flex:1}
+.result{background:var(--card);border-radius:14px;padding:20px;margin-bottom:14px;border:1px solid var(--line)}
+.badge{display:inline-block;font-size:13px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:10px}
+.yes{background:var(--green-soft);color:var(--green)}
+.maybe{background:var(--amber-soft);color:var(--amber)}
+.no{background:var(--grey-soft);color:var(--muted)}
+.amount{font:700 28px Fraunces,serif;color:var(--ink);margin:2px 0 10px}
+.amount small{font:500 15px Inter,sans-serif;color:var(--muted)}
+.why{font-size:15px;color:#3d3734}
+details{margin-top:12px;border-top:1px solid var(--line);padding-top:12px}
+summary{cursor:pointer;font-weight:600;color:var(--wine)}
+ul.docs{padding-left:20px;margin:10px 0}
+ul.docs li{margin-bottom:6px;font-size:15px}
+.link{color:var(--wine);font-weight:600}
+.summary-head{background:var(--wine);color:#fff;border-radius:14px;padding:22px 20px;margin-bottom:16px}
+.summary-head h2{color:#fff}
+.summary-head p{margin:0;opacity:.9}
+.disclaimer{background:var(--card);border-left:3px solid var(--wine);padding:14px 16px;font-size:14px;color:#3d3734;border-radius:4px;margin:20px 0}
+.actions{display:grid;gap:10px;margin-top:8px}
+.btn-line{background:var(--card);color:var(--wine);border:2px solid var(--wine);width:100%}
+footer{margin-top:36px;font-size:12px;color:var(--muted);line-height:1.5}
+.hidden{display:none}
+@media print{
+  body{background:#fff}
+  header .lock,.actions,.nav,footer .noprint{display:none}
+  .result,.summary-head{break-inside:avoid}
+  details{display:block}
+  .summary-head{background:#fff;color:var(--ink);border:2px solid var(--wine)}
+  .summary-head h2{color:var(--wine)}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./">Derechos sin cobrar</a>
+    <span class="lock">🔒 No guardamos tus datos</span>
+  </header>
+  <main id="app"></main>
+  <footer>
+    <p>Herramienta orientativa en fase de prueba (proyecto universitario). No sustituye a la resolución de la Administración: quien decide es la Seguridad Social o tu comercializadora de luz.</p>
+    <p class="noprint">Cifras de 2026 tomadas de guías públicas, pendientes de contrastar con el BOE. Todo se calcula en tu móvil: no se envía ni se guarda nada.</p>
+  </footer>
+</div>
+
+<script>
+/* ===== Cifras 2026 (orientativas, revisar con BOE / Seguridad Social) ===== */
+const C = {
+  IMV_BASE_MES: 733.60,      // renta garantizada mensual, persona sola
+  IMV_INC_MIEMBRO: 0.30,     // +30 % por cada miembro adicional
+  IMV_TOPE_ESCALA: 2.20,     // máximo 220 %
+  IMV_MONOPARENTAL: 0.22,    // complemento de monoparentalidad
+  IMV_MIN_MES: 10,           // no se paga por debajo de 10 €/mes
+  IMV_PATRIMONIO_X: 3,       // patrimonio < 3 veces la renta garantizada anual
+  CAPI_RENTA_X: 3,           // ingresos < 300 % de la renta garantizada
+  CAPI_PATRIMONIO_X: 1.5,    // patrimonio < 150 % del límite del IMV
+  CAPI_MES: {m3: 115, m6: 80.50, m18: 57.50},
+  IPREM_14: 8400,            // IPREM anual, 14 pagas
+  BONO_BASE: 1.5, BONO_ADULTO: 0.3, BONO_MENOR: 0.5, BONO_EXTRA: 1,
+  BONO_DTO: {vulnerable: 42.5, severo: 57.5},
+  MARGEN: 0.10               // ±10 % alrededor del límite = "revísalo"
+};
+const LINKS = {
+  imv: 'https://imv.seg-social.es/',
+  bono: 'https://www.bonosocial.gob.es/'
+};
+
+/* ===== Estado ===== */
+const A = {adultos: 1, m3: 0, m6: 0, m18: 0, solo: null, edad: '', residencia: null,
+           ingresos: '', patrimonio: '', especial: null, numerosa: null, imvYa: null, luz: null};
+
+const STEPS = [
+  {id:'hogar', title:'¿Quién vive en tu casa?', help:'Cuenta a todas las personas empadronadas contigo, incluido tú.', type:'hogar'},
+  {id:'solo', title:'¿Eres el único adulto que se ocupa de los niños?', help:'Por ejemplo, madre o padre solo con sus hijos.', type:'yn', when:()=>menores()>0},
+  {id:'edad', title:'¿Cuántos años tienes?', help:'La edad de la persona que pediría la ayuda.', type:'num', suffix:'años'},
+  {id:'residencia', title:'¿Llevas al menos un año viviendo legalmente en España?', help:'Con DNI o permiso de residencia en vigor.', type:'yn3'},
+  {id:'ingresos', title:'¿Cuánto ingresó todo el hogar el año pasado?', help:'Suma aproximada de sueldos, pensiones y prestaciones de todos, en un año. Si no lo sabes exacto, pon una cifra aproximada.', type:'money'},
+  {id:'patrimonio', title:'¿Cuánto tenéis en ahorros y bienes?', help:'Dinero en el banco, otro piso, un local… Sin contar la casa donde vives.', type:'money'},
+  {id:'especial', title:'¿Se da alguna de estas situaciones en tu hogar?', help:'Discapacidad del 33 % o más, dependencia de grado II o III, o víctima de violencia de género.', type:'yn'},
+  {id:'numerosa', title:'¿Tenéis título de familia numerosa o alguien cobra una pensión mínima?', type:'yn'},
+  {id:'imvYa', title:'¿Ya cobras el Ingreso Mínimo Vital?', type:'yn'},
+  {id:'luz', title:'¿Qué tipo de contrato de luz tienes?', help:'Lo pone en tu factura. El bono social solo se aplica en la tarifa regulada (PVPC).', type:'choice',
+   options:[['pvpc','Tarifa regulada (PVPC)'],['libre','Mercado libre'],['nose','No lo sé'],['notitular','La factura no está a mi nombre']]}
+];
+
+let i = -1;
+const $app = document.getElementById('app');
+const eur = n => n.toLocaleString('es-ES',{style:'currency',currency:'EUR',maximumFractionDigits:0,useGrouping:'always'});
+const eur2 = n => n.toLocaleString('es-ES',{style:'currency',currency:'EUR',minimumFractionDigits:2,maximumFractionDigits:2});
+const menores = () => A.m3 + A.m6 + A.m18;
+const visible = () => STEPS.filter(s => !s.when || s.when());
+
+/* ===== Pantallas ===== */
+function intro(){
+  $app.innerHTML = `
+    <h1>Puede que haya ayudas que ya son tuyas.</h1>
+    <p class="lead">Responde 10 preguntas y en 3 minutos sabrás si podrías tener derecho a tres ayudas: el Ingreso Mínimo Vital, el complemento por hijos y el bono social de la luz.</p>
+    <div class="stats">
+      <div class="stat"><b>52 %</b><span>de los hogares con derecho al IMV no lo pide</span></div>
+      <div class="stat"><b>71 %</b><span>no pide el complemento por hijos</span></div>
+      <div class="stat"><b>1 de 4</b><span>con derecho tiene el bono social</span></div>
+    </div>
+    <button class="btn btn-primary" id="go">Empezar</button>
+    <p class="note" style="margin-top:12px">Gratis. No pedimos tu nombre ni guardamos nada. Fuentes: AIReF (2026), EsadeEcPol y Oxfam Intermón.</p>`;
+  document.getElementById('go').onclick = () => { i = 0; render(); };
+}
+
+function render(){
+  const steps = visible();
+  if (i >= steps.length) return results();
+  const s = steps[i];
+  const pct = Math.round((i) / steps.length * 100);
+  let body = '';
+  if (s.type === 'hogar') {
+    body = counter('adultos','Adultos (18 años o más)',1) + counter('m3','Niños menores de 3 años',0)
+         + counter('m6','Niños de 3 a 5 años',0) + counter('m18','Niños de 6 a 17 años',0);
+  } else if (s.type === 'yn' || s.type === 'yn3' || s.type === 'choice') {
+    const opts = s.options || (s.type === 'yn3' ? [['si','Sí'],['no','No'],['nose','No estoy seguro']] : [['si','Sí'],['no','No']]);
+    body = `<div class="options" role="group">${opts.map(([v,l]) =>
+      `<button class="opt" data-v="${v}" aria-pressed="${A[s.id]===v}"><span class="dot"></span>${l}</button>`).join('')}</div>`;
+  } else {
+    const isMoney = s.type === 'money';
+    body = `<div class="money"><input id="inp" inputmode="numeric" autocomplete="off" placeholder="0" value="${A[s.id]}" aria-label="${s.title}"><span>${isMoney?'€':s.suffix}</span></div>
+            ${isMoney?'<p class="note">Una cifra aproximada vale.</p>':''}`;
+  }
+  $app.innerHTML = `
+    <div class="progress"><i style="width:${pct}%"></i></div>
+    <div class="step-count">Pregunta ${i+1} de ${steps.length}</div>
+    <section class="q">
+      <h2>${s.title}</h2>${s.help?`<p class="help">${s.help}</p>`:'<div style="height:14px"></div>'}
+      ${body}
+      <div class="nav">
+        <button class="btn btn-ghost" id="back">← Atrás</button>
+        <button class="btn btn-primary" id="next">${i === steps.length-1 ? 'Ver mi resultado' : 'Siguiente'}</button>
+      </div>
+    </section>`;
+  const next = document.getElementById('next');
+  const ok = () => {
+    if (s.type === 'hogar') return A.adultos >= 1;
+    if (s.type === 'money' || s.type === 'num') return String(A[s.id]).trim() !== '';
+    return A[s.id] !== null;
+  };
+  next.disabled = !ok();
+  $app.querySelectorAll('.opt').forEach(b => b.onclick = () => {
+    A[s.id] = b.dataset.v;
+    $app.querySelectorAll('.opt').forEach(o => o.setAttribute('aria-pressed', o === b));
+    next.disabled = false;
+    setTimeout(go, 180);
+  });
+  $app.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+    const k = b.dataset.k, min = k === 'adultos' ? 1 : 0;
+    A[k] = Math.max(min, Math.min(15, A[k] + Number(b.dataset.d)));
+    document.getElementById('o-'+k).value = A[k];
+  });
+  const inp = document.getElementById('inp');
+  if (inp) {
+    inp.focus();
+    inp.oninput = () => { inp.value = inp.value.replace(/[^\d]/g,''); A[s.id] = inp.value; next.disabled = !ok(); };
+    inp.onkeydown = e => { if (e.key === 'Enter' && ok()) go(); };
+  }
+  next.onclick = go;
+  document.getElementById('back').onclick = () => { if (i === 0) { i = -1; intro(); } else { i--; render(); } };
+  function go(){ i++; render(); window.scrollTo(0,0); }
+}
+
+function counter(k, label){
+  return `<div class="counter"><label>${label}</label><div class="ctl">
+    <button data-k="${k}" data-d="-1" aria-label="Quitar">−</button><output id="o-${k}">${A[k]}</output>
+    <button data-k="${k}" data-d="1" aria-label="Añadir">+</button></div></div>`;
+}
+
+/* ===== Cálculo ===== */
+function calcular(){
+  const n = A.adultos + menores();
+  const mono = A.solo === 'si' && menores() > 0;
+  const escala = Math.min(1 + C.IMV_INC_MIEMBRO * (n - 1), C.IMV_TOPE_ESCALA) + (mono ? C.IMV_MONOPARENTAL : 0);
+  const rgAnual = C.IMV_BASE_MES * 12 * escala;
+  const patLimIMV = C.IMV_PATRIMONIO_X * rgAnual;
+  const ing = Number(A.ingresos) || 0, pat = Number(A.patrimonio) || 0, edad = Number(A.edad) || 0;
+  const res = A.residencia;
+  const cerca = (v, lim) => Math.abs(v - lim) <= lim * C.MARGEN;
+
+  // IMV
+  let imv = {key:'imv', name:'Ingreso Mínimo Vital', est:'no', why:[], amount:null};
+  const cuantiaMes = (rgAnual - ing) / 12;
+  const edadOk = (edad >= 23 && edad < 65) || (edad >= 18 && menores() > 0);
+  if (A.imvYa === 'si') { imv.est = 'ya'; imv.why.push('Ya lo cobras. Revisa que la cuantía esté actualizada si ha cambiado tu situación.'); }
+  else if (res === 'no') { imv.est = 'no'; imv.why.push('Normalmente hace falta un año de residencia legal en España (hay excepciones, por ejemplo para víctimas de violencia de género o trata).'); }
+  else if (!edadOk) { imv.est = edad >= 65 ? 'maybe' : 'no';
+    imv.why.push(edad >= 65 ? 'A partir de 65 años suele corresponder una pensión no contributiva. Pregunta en servicios sociales.' : 'Normalmente hay que tener 23 años o más, o 18 si tienes hijos a cargo.'); }
+  else if (pat >= patLimIMV * (1 + C.MARGEN)) { imv.est = 'no'; imv.why.push(`Vuestro patrimonio (${eur(pat)}) parece superar el límite aproximado para tu hogar (${eur(patLimIMV)}).`); }
+  else if (cuantiaMes >= C.IMV_MIN_MES) {
+    imv.est = (res === 'nose' || cerca(ing, rgAnual) || cerca(pat, patLimIMV)) ? 'maybe' : 'yes';
+    imv.amount = cuantiaMes;
+    imv.why.push(`Para tu hogar, la renta garantizada es de unos ${eur(rgAnual)} al año y vuestros ingresos (${eur(ing)}) están por debajo.`);
+    if (res === 'nose') imv.why.push('Confirma tu tiempo de residencia legal.');
+  } else if (cerca(ing, rgAnual)) { imv.est = 'maybe'; imv.why.push('Vuestros ingresos están muy cerca del límite. Merece la pena consultarlo.'); }
+  else { imv.est = 'no'; imv.why.push(`Vuestros ingresos (${eur(ing)}) superan la renta garantizada aproximada para tu hogar (${eur(rgAnual)}).`); }
+  if (mono && imv.est !== 'no') imv.why.push('Como familia monoparental, la cuantía sube.');
+
+  // CAPI
+  let capi = {key:'capi', name:'Complemento de ayuda para la infancia', est:'no', why:[], amount:null};
+  const capiMes = A.m3 * C.CAPI_MES.m3 + A.m6 * C.CAPI_MES.m6 + A.m18 * C.CAPI_MES.m18;
+  const capiRenta = C.CAPI_RENTA_X * rgAnual, capiPat = C.CAPI_PATRIMONIO_X * patLimIMV;
+  if (menores() === 0) { capi.est = 'no'; capi.why.push('Es para hogares con niños menores de 18 años.'); }
+  else if (res === 'no') { capi.est = 'no'; capi.why.push('Normalmente hace falta un año de residencia legal en España.'); }
+  else if (ing < capiRenta && pat < capiPat) {
+    capi.est = (res === 'nose' || cerca(ing, capiRenta) || cerca(pat, capiPat)) ? 'maybe' : 'yes';
+    capi.amount = capiMes;
+    capi.why.push(`Se puede cobrar aunque no tengas el IMV. Para tu hogar, el límite de ingresos es de unos ${eur(capiRenta)} al año.`);
+    capi.why.push(`Se paga por cada niño: ${C.CAPI_MES.m3} € al mes si tiene menos de 3 años, ${C.CAPI_MES.m6.toFixed(2).replace('.',',')} € de 3 a 5 y ${C.CAPI_MES.m18.toFixed(2).replace('.',',')} € de 6 a 17.`);
+  } else if (cerca(ing, capiRenta)) { capi.est = 'maybe'; capi.amount = capiMes; capi.why.push('Vuestros ingresos están muy cerca del límite. Merece la pena consultarlo.'); }
+  else { capi.est = 'no'; capi.why.push(`Vuestros ingresos o ahorros superan el límite aproximado (${eur(capiRenta)} de ingresos al año).`); }
+
+  // Bono social
+  let bono = {key:'bono', name:'Bono social de la luz', est:'no', why:[], amount:null};
+  const extra = (A.especial === 'si' || mono) ? C.BONO_EXTRA : 0;
+  const bonoLim = C.IPREM_14 * (C.BONO_BASE + C.BONO_ADULTO * (A.adultos - 1) + C.BONO_MENOR * menores() + extra);
+  const automatico = A.imvYa === 'si' || A.numerosa === 'si' || imv.est === 'yes';
+  let dto = null;
+  if (automatico) {
+    bono.est = 'yes'; dto = ing <= bonoLim * 0.5 ? C.BONO_DTO.severo : C.BONO_DTO.vulnerable;
+    bono.why.push(A.imvYa === 'si' ? 'Si cobras el IMV, tienes derecho sin demostrar ingresos.'
+      : A.numerosa === 'si' ? 'Con familia numerosa o pensión mínima no hace falta cumplir el límite de ingresos.'
+      : 'Si te conceden el IMV, tendrás derecho sin demostrar ingresos. También puedes pedirlo ya por ingresos.');
+  } else if (ing <= bonoLim) {
+    bono.est = cerca(ing, bonoLim) ? 'maybe' : 'yes';
+    dto = ing <= bonoLim * 0.5 ? C.BONO_DTO.severo : C.BONO_DTO.vulnerable;
+    bono.why.push(`Para tu hogar, el límite de ingresos es de unos ${eur(bonoLim)} al año y estáis por debajo.`);
+  } else if (cerca(ing, bonoLim)) { bono.est = 'maybe'; dto = C.BONO_DTO.vulnerable; bono.why.push('Vuestros ingresos están muy cerca del límite. Merece la pena consultarlo.'); }
+  else { bono.why.push(`Vuestros ingresos superan el límite aproximado para tu hogar (${eur(bonoLim)} al año).`); }
+  if (bono.est !== 'no') {
+    bono.amount = dto;
+    if (A.luz === 'libre') bono.why.push('Ojo: tienes que pasarte a la tarifa regulada (PVPC) con una comercializadora de referencia. Es gratis.');
+    if (A.luz === 'nose') bono.why.push('Mira en tu factura si estás en la tarifa regulada (PVPC). Si no, tendrás que cambiarte.');
+    if (A.luz === 'notitular') bono.why.push('La factura tiene que estar a nombre de alguien del hogar. Hay que cambiar el titular.');
+    if (A.luz !== 'pvpc' && bono.est === 'yes') bono.est = 'maybe';
+  }
+  return [imv, capi, bono];
+}
+
+const DOCS = {
+  imv: ['DNI o NIE de todas las personas del hogar', 'Certificado de empadronamiento colectivo (lo da tu ayuntamiento)', 'Libro de familia o certificados de nacimiento de los hijos', 'Número de cuenta bancaria a tu nombre', 'Si estás separado o divorciado: sentencia o convenio', 'Los ingresos los comprueba la Seguridad Social con Hacienda: no hace falta la declaración de la renta'],
+  capi: ['Se pide en la misma solicitud que el IMV, aunque solo quieras el complemento', 'DNI o NIE de todas las personas del hogar', 'Certificado de empadronamiento colectivo', 'Libro de familia o certificados de nacimiento', 'Número de cuenta bancaria a tu nombre'],
+  bono: ['Formulario de solicitud de tu comercializadora de referencia', 'DNI o NIE del titular y de los demás miembros mayores de 14 años', 'Certificado de empadronamiento colectivo', 'Libro de familia (si vivís en familia)', 'Si aplica: título de familia numerosa, certificado de pensión, resolución del IMV o certificado de discapacidad', 'Una factura de luz para tener a mano el código CUPS']
+};
+const HOW = {
+  imv: `Por internet en <a class="link" href="${LINKS.imv}" target="_blank" rel="noopener">imv.seg-social.es</a> (puedes hacerlo sin certificado digital), en un centro de la Seguridad Social con cita previa o con ayuda de los servicios sociales de tu ayuntamiento. Teléfono gratuito: 900 20 22 22.`,
+  capi: `Igual que el IMV: en <a class="link" href="${LINKS.imv}" target="_blank" rel="noopener">imv.seg-social.es</a> o en un centro de la Seguridad Social.`,
+  bono: `Con una comercializadora de referencia (la lista está en <a class="link" href="${LINKS.bono}" target="_blank" rel="noopener">bonosocial.gob.es</a>). Es gratis y se renueva cada dos años.`
+};
+const LABEL = {yes:['Probablemente sí','yes'], maybe:['Puede que sí: consúltalo','maybe'], no:['Probablemente no','no'], ya:['Ya lo cobras','yes']};
+
+function results(){
+  const r = calcular();
+  const pedibles = r.filter(x => x.est === 'yes' || x.est === 'maybe');
+  const total = r.filter(x => x.amount && x.key !== 'bono' && (x.est === 'yes' || x.est === 'maybe')).reduce((a, x) => a + x.amount, 0);
+  const title = pedibles.length === 0 ? 'Con estos datos, no parece que te correspondan estas tres ayudas'
+              : pedibles.length === 1 ? 'Hay 1 ayuda que podrías pedir' : `Hay ${pedibles.length} ayudas que podrías pedir`;
+  $app.innerHTML = `
+    <div class="summary-head">
+      <h2>${title}</h2>
+      <p>${total > 0 ? `En total, unos <b>${eur(total)} al mes</b> (${eur(total*12)} al año), según tus respuestas.` : pedibles.length ? 'Mira los detalles de cada una.' : 'Si tu situación cambia, vuelve a hacer el test. Los servicios sociales de tu ayuntamiento pueden informarte de otras ayudas.'}</p>
+    </div>
+    ${r.map(card).join('')}
+    <div class="disclaimer"><b>Es una orientación, no una resolución.</b> Las cifras son aproximadas y la decisión final es de la Administración. Si tienes dudas, lleva este resumen a los servicios sociales de tu ayuntamiento.</div>
+    <div class="actions">
+      <button class="btn btn-primary" id="print">Guardar o imprimir este resumen</button>
+      <button class="btn btn-line" id="again">Volver a empezar</button>
+    </div>`;
+  document.getElementById('print').onclick = () => { $app.querySelectorAll('details').forEach(d => d.open = true); window.print(); };
+  document.getElementById('again').onclick = () => { Object.assign(A, {adultos:1,m3:0,m6:0,m18:0,solo:null,edad:'',residencia:null,ingresos:'',patrimonio:'',especial:null,numerosa:null,imvYa:null,luz:null}); i = -1; intro(); };
+  window.scrollTo(0,0);
+}
+
+function card(x){
+  const [txt, cls] = LABEL[x.est];
+  let amount = '';
+  if (x.amount && x.est !== 'no') amount = x.key === 'bono'
+    ? `<div class="amount">${String(x.amount).replace('.',',')} % <small>de descuento en la factura</small></div>`
+    : `<div class="amount">≈ ${eur2(x.amount)} <small>al mes</small></div>`;
+  const show = x.est === 'yes' || x.est === 'maybe';
+  return `<article class="result">
+    <span class="badge ${cls}">${txt}</span>
+    <h2 style="font-size:22px">${x.name}</h2>
+    ${amount}
+    ${x.why.map(w => `<p class="why">${w}</p>`).join('')}
+    ${show ? `<details><summary>Qué papeles necesitas y dónde pedirla</summary>
+      <ul class="docs">${DOCS[x.key].map(d => `<li>${d}</li>`).join('')}</ul>
+      <p class="why"><b>Dónde:</b> ${HOW[x.key]}</p></details>` : ''}
+  </article>`;
+}
+
+intro();
+</script>
+</body>
+</html>
