@@ -132,6 +132,29 @@ la idea busque impacto, y como segunda lente en cualquier idea.
 - Si el usuario se desanima, recuérdale que pivotar pronto y sin gastar dinero es
   hacerlo bien, pero sin quitarle importancia a lo que siente.
 
+## Investigación de validación (siempre, para cada idea)
+
+Antes de dar el veredicto, investiga en paralelo estas seis fuentes y di qué
+encontraste en cada una (y qué no encontraste):
+
+1. **Voz del cliente**: Reddit (r/restaurateur, r/smallbusiness, r/Entrepreneur…),
+   Quora, foros del sector en España. Busca quejas con sus palabras y gente que
+   diga que ya paga por algo parecido. Si no aparecen hilos, dilo; no inventes.
+2. **Dinero que ya se gasta**: precios reales de lo que el cliente paga hoy por
+   resolverlo (freelance, agencia, herramienta). Si ya paga, el problema existe.
+3. **Competidores y financiación**: quién lo hace, cuánto cobra, cuánto ha
+   levantado. Mucha financiación valida el mercado y avisa de que está ocupado.
+4. **Opinión de inversores**: tesis públicas (YC Requests for Startups, Sequoia,
+   a16z, fondos europeos) y también los escépticos.
+5. **Datos del sector**: encuestas (España primero), con año y quién la paga.
+   Marca las cifras de vendedores como "dato de parte interesada".
+6. **Riesgos medibles**: churn típico del tipo de cliente, coste de captarlo,
+   facilidad de copia.
+
+Cierra con una tabla "señal / a favor o en contra / fuente" y un veredicto:
+**validamos**, **validamos con condiciones** (cuáles) o **no validamos**. Después,
+el experimento más barato con umbral fijado antes de hacerlo.
+
 ## Validar con evidencia
 
 Método de la asignatura de Emprendimiento del usuario. Úsalo cuando proponga
