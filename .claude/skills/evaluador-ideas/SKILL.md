@@ -260,3 +260,11 @@ añade uno nuevo cuando el usuario detecte un fallo que tú no viste.
 6. **No proponer solo ideas "seguras".** Cuando el usuario pide ideas, mezclar
    problemas conocidos con apuestas más ambiciosas, y recordar que las mejores
    ideas suelen salir de un problema que el fundador vive de cerca.
+
+### Lección: las ideas que propone Claude también se validan antes de presentarlas
+Al pedir "innova algo diferente", propuse un clip que certifica fotos y NFC para
+medir clientes como si fueran nuevos. Al buscar: Truepic (~36 M$), el Pixel 10 con
+C2PA de serie, DepositProof, Tapget, Tappflow… ya existían. Regla: antes de decir
+"no lo he visto", haz al menos una búsqueda de competidores por idea. Si no da
+tiempo, márcala como "hipótesis sin comprobar". Las mejores ideas suelen salir de
+problemas que el usuario vive de cerca, no de pedirle a Claude que invente.
