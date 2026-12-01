@@ -7,7 +7,7 @@ description: |
   "vale la pena", "ya existe" o "qué tecnología se podría usar". Da un veredicto
   honesto (invertiría / no invertiría / solo si…), no un sí por defecto.
 metadata:
-  version: "1.3.0"
+  version: "1.4.0"
 ---
 
 # Evaluador de ideas
@@ -180,6 +180,35 @@ cómo comprobar una idea, y para revisar su trabajo antes de entregarlo.
 - **Aprender de referentes.** Para cada empresa: qué hicieron, por qué les
   funcionó y qué se puede aprender. Ejemplo clásico: Dropbox validó con un vídeo
   antes de construir el producto.
+
+## Mirada de operaciones
+
+Criterios de la asignatura de Producción. Úsalos para preguntar cómo se fabrica
+o se presta el servicio y qué pasa al crecer, que es donde muchas ideas se rompen.
+
+- **Cuello de botella al escalar.** Dibuja el proceso de entrega del producto o
+  servicio (tareas, flujos de material e información, esperas). La capacidad la
+  marca la tarea más lenta. Si esa tarea es una persona (el fundador, un
+  creativo, un repartidor), la empresa no escala sin rediseñarla.
+- **Tipo de proceso.** Proyectos y taller: flexibles, a medida, poco volumen,
+  personal cualificado (una agencia). Lotes, cadena y continuos: eficientes,
+  estandarizados, gran volumen (un producto de software). Pregunta si la idea
+  puede moverse hacia lo estandarizado sin perder su valor.
+- **Trade-offs y foco.** Ninguna startup gana en coste, calidad, entrega,
+  flexibilidad y servicio a la vez. Pide que elija uno o dos (sus order
+  winners) y cumpla el mínimo en el resto (order qualifiers).
+- **Pull frente a push.** Producir o preparar solo lo que ya se ha pedido reduce
+  inventario y desperdicio (preventas, reservas, listas de espera); producir
+  según previsiones arriesga stock sin vender.
+- **Muda.** Busca desperdicio en el modelo: sobreproducción, esperas, transporte,
+  inventario, pasos que no aportan valor y defectos.
+- **Cadena de valor.** Señala en qué actividad (logística, operaciones,
+  marketing y ventas, servicio, compras, tecnología, personas) está la ventaja.
+  Si la ventaja está en una sola actividad fácil de copiar, es débil; si está en
+  cómo encaja todo el sistema de actividades (como Zara), es fuerte.
+- **Eficiencia y eficacia.** Eficiencia: cuántos recursos cuesta entregar cada
+  unidad. Eficacia: si se cumple la propuesta de valor. Una startup necesita las
+  dos antes de pedir inversión.
 
 ## Lecciones aprendidas
 
