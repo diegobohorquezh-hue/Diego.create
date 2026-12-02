@@ -1,0 +1,395 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Wetaca · Edición especial de Producción</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400..700&family=Archivo:wght@400..800&family=Bodoni+Moda:wght@400..900&display=swap">
+<style>:root{
+  --paper:#F4DCCA; --paper2:#EACAB3; --ink:#15110F; --brown:#5B3A2C; --red:#C8102E;
+  --rule:#15110F; --tint:#CDA78F; --night:#15110F; --nightText:#F4DCCA; --nightSoft:#D9B9A3;
+}
+body{ font-family:'Archivo', Arial, sans-serif; color:var(--ink); font-variant-numeric:tabular-nums; }
+section{ padding:72px 128px 112px 128px; background:var(--paper); color:var(--ink); display:flex; flex-direction:column; }
+section.p2{ background:var(--paper2); }
+section.night{ background:var(--night); color:var(--nightText); }
+section.red{ background:var(--red); color:#FBEFE6; }
+
+/* running head of the paper */
+.folio{ display:flex; justify-content:space-between; padding:0 0 14px 0; }
+.folio p{ font-size:24px; margin:0; color:var(--brown); }
+section.night .folio p{ color:var(--nightSoft); }
+section.red .folio p{ color:#F7D3CB; }
+.rule2{ height:10px; border-top:6px solid var(--rule); border-bottom:2px solid var(--rule); margin:0 0 40px 0; }
+section.night .rule2{ border-color:var(--nightText); }
+section.red .rule2{ border-color:#FBEFE6; }
+.rule{ height:2px; background:var(--rule); }
+
+/* headlines */
+h1,h2{ font-family:'Archivo Narrow', 'Arial Narrow', Arial, sans-serif; font-weight:700; letter-spacing:-1px; }
+.hl{ font-size:96px; line-height:0.98; margin:0 0 24px 0; max-width:1600px; }
+.dek{ font-size:34px; line-height:1.3; color:var(--brown); margin:0 0 40px 0; max-width:1250px; }
+section.night .dek{ color:var(--nightSoft); }
+.txt{ font-size:28px; line-height:1.42; margin:0; }
+.cap{ font-size:24px; line-height:1.35; color:var(--brown); margin:0; }
+section.night .cap{ color:var(--nightSoft); }
+.red-t{ color:var(--red); }
+.foot{ position:absolute; left:128px; bottom:48px; width:1664px; font-size:24px; color:var(--brown); }
+section.night .foot{ color:var(--nightSoft); }
+
+/* the one authored moment: ink settling on paper */
+.ink{ animation:ink 900ms cubic-bezier(.16,1,.3,1) both; animation-delay:calc(var(--i, 0) * 110ms); }
+@keyframes ink{ from{ opacity:0; filter:blur(10px); } to{ opacity:1; filter:blur(0); } }
+.draw{ animation:draw 900ms cubic-bezier(.16,1,.3,1) both; transform-origin:left center; animation-delay:calc(var(--i, 0) * 110ms); }
+@keyframes draw{ from{ transform:scaleX(0); } to{ transform:scaleX(1); } }
+.up{ animation:up 900ms cubic-bezier(.16,1,.3,1) both; transform-origin:center bottom; animation-delay:calc(var(--i, 0) * 120ms + 150ms); }
+@keyframes up{ from{ transform:scaleY(0.01); } to{ transform:scaleY(1); } }
+.fragment{ opacity:0; filter:blur(8px); transition:opacity 500ms ease, filter 500ms ease; }
+.fragment.visible{ opacity:1; filter:blur(0); }
+
+/* front page */
+.nameplate{ font-family:'Bodoni Moda', Didot, Georgia, serif; font-weight:800; font-size:210px; line-height:0.9; letter-spacing:-4px; margin:0; text-align:center; }
+.plate-sub{ display:flex; justify-content:space-between; padding:14px 0; border-top:2px solid var(--rule); border-bottom:6px solid var(--rule); margin:18px 0 44px 0; }
+.plate-sub p{ font-size:24px; margin:0; }
+.front{ display:grid; grid-template-columns:1fr 470px; gap:56px; }
+.front .hl{ font-size:104px; }
+.ticker{ border-left:2px solid var(--rule); padding:0 0 0 36px; display:flex; flex-direction:column; gap:22px; }
+.tick-n{ font-size:64px; font-weight:800; line-height:1; margin:0; }
+.tick-l{ font-size:24px; color:var(--brown); margin:6px 0 0 0; line-height:1.3; }
+
+/* statement */
+.quote{ font-family:'Archivo Narrow', 'Arial Narrow', Arial, sans-serif; font-weight:700; font-size:112px; line-height:1.0; letter-spacing:-2px; margin:0; max-width:1600px; }
+.quote .red-t{ color:#FF5A4E; }
+
+/* listings table */
+.listing{ font-size:30px; width:100%; color:var(--ink); }
+.cols2{ display:grid; grid-template-columns:1fr 1fr; gap:0; }
+.colA{ padding:0 48px 0 0; border-right:2px solid var(--rule); }
+.colB{ padding:0 0 0 48px; }
+.cols3{ display:grid; grid-template-columns:1fr 1fr 1fr; gap:0; }
+.c3{ padding:0 40px; border-left:2px solid var(--rule); }
+.c3.first{ padding-left:0; border-left:none; }
+.c3 h2{ font-size:48px; line-height:1.02; margin:0 0 16px 0; }
+.big-n{ font-family:'Archivo Narrow', Arial, sans-serif; font-weight:700; font-size:120px; line-height:0.9; margin:0 0 12px 0; color:var(--red); }
+
+/* value chain */
+.chain{ display:grid; grid-template-columns:1fr 1fr 1fr 1fr 1fr; border-top:2px solid var(--rule); border-bottom:2px solid var(--rule); }
+.link{ padding:26px 24px 30px 24px; border-left:2px solid var(--rule); }
+.link.first{ border-left:none; padding-left:0; }
+.link h2{ font-size:40px; line-height:1.02; margin:0 0 12px 0; }
+.link.win{ background:var(--ink); color:var(--paper); }
+.link.win.first{ padding-left:24px; }
+.link.win .cap{ color:var(--nightSoft); }
+.mark{ font-size:24px; font-weight:800; color:var(--red); margin:0 0 10px 0; }
+.link.win .mark{ color:#FF5A4E; }
+
+/* ranked bars */
+.rank{ display:grid; grid-template-columns:64px 330px 1fr 520px; gap:24px; align-items:center; padding:18px 0; border-bottom:2px solid var(--rule); }
+.rank .pos{ font-family:'Archivo Narrow', Arial, sans-serif; font-size:56px; font-weight:700; margin:0; }
+.rank .nm{ font-size:34px; font-weight:700; margin:0; }
+.barbox{ height:34px; }
+.bar{ height:34px; background:var(--ink); }
+.bar.hot{ background:var(--red); }
+
+/* pro / contra */
+.pc{ display:grid; grid-template-columns:1fr 1fr; border-top:6px solid var(--rule); }
+.pc .h{ font-family:'Archivo Narrow', Arial, sans-serif; font-size:40px; font-weight:700; margin:0; padding:16px 0; border-bottom:2px solid var(--rule); }
+.pc .cell{ padding:22px 32px 22px 0; border-bottom:2px solid var(--rule); }
+.pc .cell p{ font-size:32px; line-height:1.25; margin:0; }
+
+/* process strip */
+.lane{ display:grid; grid-template-columns:250px 1fr; border-bottom:2px solid var(--rule); }
+.lane-name{ padding:24px 20px 24px 0; }
+.lane-name p{ font-family:'Archivo Narrow', Arial, sans-serif; font-size:34px; font-weight:700; margin:0; }
+.lane-steps{ display:flex; align-items:center; gap:18px; padding:20px 0; }
+.st{ display:flex; align-items:center; gap:12px; }
+.num{ font-size:24px; font-weight:800; color:var(--paper); background:var(--ink); padding:4px 12px; border-radius:20px; margin:0; }
+.num.info{ background:var(--paper); color:var(--ink); border:2px dashed var(--ink); }
+.st p.w{ font-size:28px; margin:0; line-height:1.15; }
+.inv{ display:flex; align-items:center; gap:8px; }
+.inv p{ font-size:24px; color:var(--red); font-weight:700; margin:0; line-height:1.1; }
+.sep{ width:36px; height:2px; background:var(--ink); }
+
+/* spectrum scale */
+.scale{ display:grid; grid-template-columns:1fr 1fr 1fr 1fr 1fr; border-top:6px solid var(--rule); }
+.tk{ padding:20px 0 0 0; border-left:2px solid var(--rule); }
+.tk p{ font-size:34px; font-weight:700; margin:0 0 0 20px; color:var(--brown); }
+.tk.on{ background:var(--red); border-left-color:var(--red); }
+.tk.on p{ color:#FBEFE6; }
+
+/* capacity chart */
+.chart{ display:flex; align-items:flex-end; gap:64px; height:440px; border-bottom:6px solid var(--rule); padding:0 0 0 8px; }
+.ccol{ width:200px; height:440px; display:flex; flex-direction:column; justify-content:flex-end; }
+.cv{ font-size:32px; font-weight:800; margin:0 0 10px 0; }
+.cbar{ width:200px; background:var(--tint); }
+.cbar.hot{ background:var(--red); }
+.clab{ display:flex; gap:64px; padding:12px 0 0 8px; }
+.clab p{ width:200px; font-size:24px; margin:0; }
+
+/* staircase */
+.stair{ display:grid; grid-template-columns:1fr 1fr 1fr 1fr; border-top:6px solid var(--nightText); }
+.stp{ padding:28px 32px 0 0; }
+.stp .v{ font-family:'Archivo Narrow', Arial, sans-serif; font-size:150px; font-weight:700; line-height:0.9; margin:0 0 14px 0; }
+.stp .k{ font-size:26px; font-weight:800; margin:0 0 8px 0; color:#FF5A4E; }
+
+body{margin:0;background:#888}
+section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overflow:hidden;margin:0 auto 40px auto}
+*{animation:none!important}
+.shown{opacity:1;filter:none}
+</style></head><body>
+<section data-document-role="page" data-label="Wetaca" data-speaker-notes="Buenos días. Voy a presentar Wetaca, una empresa madrileña que vende comida casera en táperes por suscripción. La elegí porque su ventaja no está en la receta, sino en cómo produce. En unos diez minutos recorro el temario con su caso: estrategia, proceso, tipo de producción y capacidad." id="cover" data-transition="fade">
+<h1 class="nameplate ink">Wetaca</h1>
+<div class="plate-sub draw" style="--i:2"><p>Edición especial de Producción</p><p>Universidad Camilo José Cela</p><p>Diciembre de 2026</p></div>
+<div class="front">
+<div>
+<h2 class="hl ink" style="--i:3">La cocina que vende antes de encender el fuego</h2>
+<p class="dek ink" style="--i:5">Cómo se cocinan 80.000 platos a la semana sin cocinar de más. Análisis de operaciones de una empresa madrileña de comida casera por suscripción.</p>
+<p class="txt ink" style="--i:6"><b>Por Diego Bohorquez</b></p>
+</div>
+<div class="ticker">
+<div class="ink" style="--i:6"><p class="tick-n">80.000</p><p class="tick-l">platos por semana</p></div>
+<div class="ink" style="--i:7"><p class="tick-n">16 M€</p><p class="tick-l">facturados en 2023, <span class="red-t"><b>+23 %</b></span> en 2024</p></div>
+<div class="ink" style="--i:8"><p class="tick-n">23:55</p><p class="tick-l">del miércoles: cierre de la carta</p></div>
+</div>
+</div>
+
+</section>
+<section data-document-role="page" data-label="gancho" data-speaker-notes="Esta es la idea de todo el trabajo. Un restaurante tiene que adivinar cuánta gente vendrá y cocinar antes. Wetaca hace al revés: primero vende, cierra los pedidos el miércoles por la noche y solo entonces compra y cocina. Todo lo que voy a contar sale de esta decisión." id="gancho" class="night" data-transition="fade">
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 2 · La idea</p></div>
+<div class="rule2 draw"></div>
+<div style="flex:1; display:flex; flex-direction:column; justify-content:center">
+<p class="quote ink" style="--i:1">Un restaurante cocina y espera a que lleguen clientes.</p>
+<p class="quote ink" style="--i:7; margin-top:48px">Wetaca <span class="red-t">espera a los clientes</span> y luego cocina.</p>
+</div>
+
+</section>
+<section data-document-role="page" data-label="De un piso en Prosperidad a una nave de 3.500 m²" data-speaker-notes="La fundaron Andrés Casal, que salió en MasterChef, y Efrén Álvarez. Empezaron cocinando en su piso; hoy hacen más de 80.000 platos semanales desde una sola nave en Villaverde. Facturaron 16 millones en 2023, crecieron un 23 % en 2024 con 602.000 euros de beneficio, y este año han entrado en 70 supermercados BM." id="empresa">
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 3 · La empresa</p></div>
+<div class="rule2 draw"></div>
+<div style="display:grid; grid-template-columns:560px 1fr; gap:64px">
+<div>
+<h2 class="hl ink" style="font-size:80px">De un piso en Prosperidad a una nave de 3.500 m²</h2>
+<p class="txt ink" style="--i:2">Andrés Casal y Efrén Álvarez empezaron cocinando los domingos en casa y envasando al vacío. Su primer local sacaba unos 50 pedidos a la semana.</p>
+</div>
+<table class="listing ink" style="--i:3">
+<tr><th style="width:56%">Ficha de la compañía</th><th style="width:26%; text-align:right">Dato</th><th style="width:18%; text-align:right">Año</th></tr>
+<tr><td>Facturación</td><td style="text-align:right">16 M€</td><td style="text-align:right">2023</td></tr>
+<tr><td>Crecimiento de ventas</td><td style="text-align:right; color:#C8102E">+23 %</td><td style="text-align:right">2024</td></tr>
+<tr><td>Beneficio neto</td><td style="text-align:right">602.000 €</td><td style="text-align:right">2024</td></tr>
+<tr><td>Platos por semana</td><td style="text-align:right">80.000</td><td style="text-align:right">2025</td></tr>
+<tr><td>Platos en carta cada semana</td><td style="text-align:right">40</td><td style="text-align:right">—</td></tr>
+<tr><td>Cocinas</td><td style="text-align:right">1</td><td style="text-align:right">Villaverde</td></tr>
+<tr><td>Supermercados BM (canal nuevo)</td><td style="text-align:right">70</td><td style="text-align:right">2026</td></tr>
+</table>
+</div>
+<p class="foot">Fuentes: El Español (2022), Xataka, Profesional Horeca, Escuela de Negocios UEMC, Reason Why (2026).</p>
+
+</section>
+<section data-document-role="page" data-label="La ventaja está en comprar y cocinar solo lo vendido" data-speaker-notes="Con la cadena de valor de Porter se ve dónde gana Wetaca. El reparto o el marketing los puede copiar cualquiera. Lo difícil de copiar son las dos primeras: comprar solo lo que ya está vendido y cocinarlo en grandes lotes con recetas estandarizadas. Por eso van en negro." id="cadena" class="p2">
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 4 · Tema 3</p></div>
+<div class="rule2 draw"></div>
+<h2 class="hl ink">La ventaja está en comprar y cocinar solo lo vendido</h2>
+<p class="dek ink" style="--i:2">Cadena de valor de Porter. Las dos primeras actividades son las difíciles de copiar.</p>
+<div class="chain ink" style="--i:4">
+<div class="link win first"><p class="mark">Aquí gana</p><h2>Logística de entrada</h2><p class="cap">Compra tras el cierre, con la cantidad ya conocida</p></div>
+<div class="link win"><p class="mark">Aquí gana</p><h2>Operaciones</h2><p class="cap">Prepara, cocina por lotes, abate, envasa</p></div>
+<div class="link"><p class="mark" style="color:#5B3A2C">Primaria</p><h2>Logística de salida</h2><p class="cap">Monta el pedido y reparte en franja de hora y media</p></div>
+<div class="link"><p class="mark" style="color:#5B3A2C">Primaria</p><h2>Marketing y ventas</h2><p class="cap">Web y suscripción que se repite sola</p></div>
+<div class="link"><p class="mark" style="color:#5B3A2C">Primaria</p><h2>Servicio</h2><p class="cap">Pausas, cambios e incidencias</p></div>
+</div>
+<p class="txt ink" style="--i:6; margin-top:28px"><b>Soporte:</b> tecnología de pedidos y planificación, compras, chefs que diseñan la carta y recursos humanos.</p>
+
+</section>
+<section data-document-role="page" data-label="La calidad manda; el coste va detrás" data-speaker-notes="De los cinco objetivos de producción, el que manda es la calidad: promete comida de chef y no puede fallar en seguridad alimentaria. Después vienen flexibilidad, por la carta rotativa, y plazo de entrega entendido como fiabilidad: llegar el día y en la franja prometidos. El orden es mi valoración a partir de lo que la empresa comunica." id="objetivos">
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 5 · Tema 4</p></div>
+<div class="rule2 draw"></div>
+<h2 class="hl ink">La calidad manda; el coste va detrás</h2>
+<p class="dek ink" style="--i:2">Los cinco objetivos de producción, ordenados por el peso que les da Wetaca (valoración propia).</p>
+<div style="border-top:6px solid #15110F">
+<div class="rank"><p class="pos">1</p><p class="nm">Calidad</p><div class="barbox"><div class="bar hot draw" style="--i:3; width:100%"></div></div><p class="cap">«Comida de chef» y seguridad alimentaria</p></div>
+<div class="rank"><p class="pos">2</p><p class="nm">Flexibilidad</p><div class="barbox"><div class="bar draw" style="--i:4; width:82%"></div></div><p class="cap">40 platos nuevos cada semana</p></div>
+<div class="rank"><p class="pos">3</p><p class="nm">Plazo de entrega</p><div class="barbox"><div class="bar draw" style="--i:5; width:76%"></div></div><p class="cap">Fiabilidad en la franja, no rapidez</p></div>
+<div class="rank"><p class="pos">4</p><p class="nm">Coste</p><div class="barbox"><div class="bar draw" style="--i:6; width:62%"></div></div><p class="cap">Competir con cocinar en casa</p></div>
+<div class="rank"><p class="pos">5</p><p class="nm">Servicio</p><div class="barbox"><div class="bar draw" style="--i:7; width:44%"></div></div><p class="cap">Pausar o cambiar la suscripción fácil</p></div>
+</div>
+
+</section>
+<section data-document-role="page" data-label="Lo que Wetaca decide no ser" data-speaker-notes="Cada clic es una renuncia. La carta cerrada le quita a quien decide a última hora, pero le dice con días de antelación qué cocinar. El reparto programado no compite en rapidez, pero agrupa pedidos y abarata el envío. Una sola cocina le da escala y control de calidad a cambio de más kilómetros. Y lo fresco sabe más a casero, pero obliga a cocinar y repartir muy rápido." id="tradeoffs" class="p2">
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 6 · Tema 5</p></div>
+<div class="rule2 draw"></div>
+<h2 class="hl ink">Lo que Wetaca decide no ser</h2>
+<p class="dek ink" style="--i:2">Trade-offs: no se puede ser el mejor en todo (Skinner).</p>
+<div class="pc">
+<p class="h">Elige</p><p class="h red-t">Renuncia a</p>
+<div class="cell shown" data-fragment-index="0"><p>Carta cerrada cada miércoles</p></div>
+<div class="cell shown" data-fragment-index="0"><p>Pedir cuando quieras, como en Glovo</p></div>
+<div class="cell shown" data-fragment-index="1"><p>Reparto en días y franjas fijos</p></div>
+<div class="cell shown" data-fragment-index="1"><p>La entrega inmediata</p></div>
+<div class="cell shown" data-fragment-index="2"><p>Una sola cocina central</p></div>
+<div class="cell shown" data-fragment-index="2"><p>Estar cerca del cliente</p></div>
+<div class="cell shown" data-fragment-index="3"><p>Plato fresco que dura unos 8 días</p></div>
+<div class="cell shown" data-fragment-index="3"><p>La larga duración del congelado</p></div>
+</div>
+
+</section>
+<section data-document-role="page" data-label="Lo mínimo para entrar y lo que hace que te elijan" data-speaker-notes="Los qualifiers son lo mínimo: si un táper llega mal o tarde, da igual lo rico que esté. Los winners son por lo que la gente elige Wetaca: la variedad, el sabor casero y no tener que pensar qué comer. Y el cono de arena explica el orden en que lo construyó: primero calidad, luego entrega fiable, luego flexibilidad y al final coste, gracias a la escala. Funciona: quien se queda hace con Wetaca el 40 % de sus comidas calientes." id="winners">
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 7 · Tema 5</p></div>
+<div class="rule2 draw"></div>
+<h2 class="hl ink" style="margin-bottom:40px">Lo mínimo para entrar y lo que hace que te elijan</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr 560px; gap:0">
+<div class="colA ink" style="--i:2">
+<p class="txt" style="font-weight:800; padding:0 0 12px 0; border-bottom:6px solid #15110F">Order qualifiers</p>
+<p class="txt" style="padding:18px 0; border-bottom:2px solid #15110F">Seguridad alimentaria y frío</p>
+<p class="txt" style="padding:18px 0; border-bottom:2px solid #15110F">Llegar el día prometido</p>
+<p class="txt" style="padding:18px 0; border-bottom:2px solid #15110F">Precio razonable por plato</p>
+<p class="cap" style="padding-top:14px">Si fallan, no entras.</p>
+</div>
+<div class="colB ink" style="--i:4; padding-right:48px; border-right:2px solid #15110F">
+<p class="txt red-t" style="font-weight:800; padding:0 0 12px 0; border-bottom:6px solid #C8102E">Order winners</p>
+<p class="txt" style="padding:18px 0; border-bottom:2px solid #15110F">Variedad: 40 platos que rotan</p>
+<p class="txt" style="padding:18px 0; border-bottom:2px solid #15110F">Sabor casero diseñado por chefs</p>
+<p class="txt" style="padding:18px 0; border-bottom:2px solid #15110F">No pensar: la suscripción</p>
+<p class="cap" style="padding-top:14px">Por esto te eligen.</p>
+</div>
+<div style="padding-left:48px; display:flex; flex-direction:column; align-items:center; gap:8px">
+<p class="cap ink" style="--i:6; margin-bottom:8px; align-self:flex-start">Cono de arena (Ferdows y De Meyer): cada capa se apoya en la anterior.</p>
+<p class="ink" style="--i:12; width:200px; text-align:center; font-size:28px; font-weight:800; padding:14px 0; margin:0; background:#CDA78F">Coste</p>
+<p class="ink" style="--i:11; width:300px; text-align:center; font-size:28px; font-weight:800; padding:14px 0; margin:0; background:#5B3A2C; color:#F4DCCA">Flexibilidad</p>
+<p class="ink" style="--i:10; width:400px; text-align:center; font-size:28px; font-weight:800; padding:14px 0; margin:0; background:#15110F; color:#F4DCCA">Entrega</p>
+<p class="ink" style="--i:9; width:500px; text-align:center; font-size:28px; font-weight:800; padding:14px 0; margin:0; background:#C8102E; color:#FBEFE6">Calidad</p>
+</div>
+</div>
+
+</section>
+<section data-document-role="page" data-label="Así viaja un táper: la información va por delante" data-speaker-notes="Este es el mapa con la notación de clase, en tres franjas. Arriba, en discontinua, la información: hasta el cierre del miércoles no se compra ni se cocina nada de esa semana. En medio, la cocina: preparar, cocinar por lotes, abatir y envasar, con inventario de materia prima y de producto en curso. Abajo, la salida: control, cámara fría, montaje del pedido y reparto. Lo que sobra se dona. El orden interno de la nave es una reconstrucción a partir de lo público." id="mapa" class="p2">
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 8 · Tema 6</p></div>
+<div class="rule2 draw"></div>
+<h2 class="hl ink" style="margin-bottom:12px">Así viaja un táper: la información va por delante</h2>
+<p class="dek ink" style="--i:2; margin-bottom:24px">Mapa del proceso. Línea discontinua: información. Triángulo: inventario.</p>
+<div style="border-top:6px solid #15110F">
+<div class="lane ink" style="--i:3"><div class="lane-name"><p>Pedido</p></div>
+<div class="lane-steps">
+<div class="st"><p class="num info">1</p><p class="w">El cliente elige</p></div><div class="sep" style="background:none; border-top:2px dashed #15110F"></div>
+<div class="st"><p class="num info">2</p><p class="w">Cierre de carta<br>miércoles 23:55</p></div><div class="sep" style="background:none; border-top:2px dashed #15110F"></div>
+<div class="st"><p class="num info">3</p><p class="w">Planifica y compra</p></div>
+</div></div>
+<div class="lane ink" style="--i:6"><div class="lane-name"><p>Cocina</p></div>
+<div class="lane-steps">
+<div class="inv"><svg width="44" height="38" viewBox="0 0 44 38" aria-label="Inventario"><path d="M2 2 H42 L22 36 Z" fill="none" stroke="#C8102E" stroke-width="3"/></svg><p>Materia<br>prima</p></div><div class="sep"></div>
+<div class="st"><p class="num">4</p><p class="w">Preparar</p></div><div class="sep"></div>
+<div class="st"><p class="num">5</p><p class="w">Cocinar<br>por lotes</p></div><div class="sep"></div>
+<div class="st"><p class="num">6</p><p class="w">Abatir</p></div><div class="sep"></div>
+<div class="inv"><svg width="44" height="38" viewBox="0 0 44 38" aria-label="Inventario"><path d="M2 2 H42 L22 36 Z" fill="none" stroke="#C8102E" stroke-width="3"/></svg><p>En<br>curso</p></div><div class="sep"></div>
+<div class="st"><p class="num">7</p><p class="w">Envasar y<br>etiquetar</p></div>
+</div></div>
+<div class="lane ink" style="--i:9"><div class="lane-name"><p>Salida</p></div>
+<div class="lane-steps">
+<div class="st"><p class="num">8</p><p class="w">Control de<br>calidad</p></div><div class="sep"></div>
+<div class="inv"><svg width="44" height="38" viewBox="0 0 44 38" aria-label="Inventario"><path d="M2 2 H42 L22 36 Z" fill="none" stroke="#C8102E" stroke-width="3"/></svg><p>Terminado<br>en frío</p></div><div class="sep"></div>
+<div class="st"><p class="num">9</p><p class="w">Montar pedidos</p></div><div class="sep"></div>
+<div class="st"><p class="num">10</p><p class="w">Reparto en franja<br>de hora y media</p></div>
+</div></div>
+</div>
+
+</section>
+<section data-document-role="page" data-label="Cocina por lotes, con lógica Just in Time" data-speaker-notes="En el espectro de procesos, Wetaca es producción por lotes: cada plato se cocina en grandes cantidades y entre uno y otro hay que cambiar receta y limpiar, que es el tiempo de configuración. Pero funciona con la lógica del Just in Time: es pull, la demanda tira. [Clic] El reto nuevo es el supermercado. Ahí no hay pedido previo, así que esa parte es push, y le vuelven los problemas que el modelo online había evitado." id="tipo">
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 9 · Temas 6, 7 y 8</p></div>
+<div class="rule2 draw"></div>
+<h2 class="hl ink">Cocina por lotes, con lógica Just in Time</h2>
+<div class="scale ink" style="--i:2">
+<div class="tk" style="border-left:none"><p style="margin-left:0">Proyectos</p></div>
+<div class="tk"><p>Taller</p></div>
+<div class="tk on"><p>Lotes · Wetaca</p></div>
+<div class="tk"><p>Cadena</p></div>
+<div class="tk"><p>Continuo</p></div>
+</div>
+<div style="display:flex; justify-content:space-between; padding:12px 0 0 0"><p class="cap">Más flexible, menos volumen</p><p class="cap">Más eficiente, más volumen</p></div>
+<div class="cols2" style="margin-top:44px; border-top:2px solid #15110F; padding-top:28px">
+<div class="colA ink" style="--i:4"><h2 style="font-size:56px; margin:0 0 12px 0">Online: pull</h2><p class="txt">Primero vende, luego cocina. La demanda tira de la producción: casi sin sobreproducción ni stock. Cada plato es un lote con su tiempo de configuración.</p></div>
+<div class="colB shown"><h2 style="font-size:56px; margin:0 0 12px 0" class="red-t">Supermercado BM: push</h2><p class="txt">En 70 tiendas nadie pide antes: produce por previsión y vuelven el stock y el riesgo de caducidad.</p></div>
+</div>
+
+</section>
+<section data-document-role="page" data-label="El desperdicio que evita y el que le queda" data-speaker-notes="El Just in Time busca eliminar la muda. Wetaca elimina bien la sobreproducción y el inventario porque cocina lo vendido y dona lo que sobra. Donde le queda más desperdicio, en rojo, es en el transporte, por tener una sola cocina para toda la Península, y en los defectos de entrega: en la OCU hay reclamaciones por retrasos y pedidos que no llegan." id="muda" class="p2">
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 10 · Tema 8</p></div>
+<div class="rule2 draw"></div>
+<h2 class="hl ink" style="margin-bottom:36px">El desperdicio que evita y el que le queda</h2>
+<table class="listing ink" style="--i:2">
+<tr><th style="width:22%">Muda</th><th style="width:39%">Cómo la reduce</th><th style="width:39%">Dónde sigue habiendo</th></tr>
+<tr><td>Sobreproducción</td><td>Cocina lo pedido y dona el excedente</td><td>Margen de seguridad por plato</td></tr>
+<tr><td>Inventario</td><td>Poca materia prima y poco terminado</td><td>Platos esperando al reparto</td></tr>
+<tr><td>Transporte</td><td>Agrupa pedidos por días y zonas</td><td style="color:#C8102E">Una sola cocina para toda la Península</td></tr>
+<tr><td>Defectos</td><td>Recetas estandarizadas y control</td><td style="color:#C8102E">Retrasos y entregas fallidas (reclamaciones en la OCU)</td></tr>
+<tr><td>Esperas</td><td>La carta cerrada permite planificar</td><td>Días desde que pides hasta que recibes</td></tr>
+</table>
+
+</section>
+<section data-document-role="page" data-label="El frío marca el ritmo de la cocina" data-speaker-notes="Wetaca no publica sus tiempos, así que hago un ejemplo con datos supuestos. Si hace 80.000 platos en cinco días y dos turnos, necesita unos 1.000 por hora. Con un lote de 500 raciones, la tarea más lenta es abatir, enfriar rápido, con 45 minutos. Ese es el cuello de botella y marca el tiempo de ciclo. La capacidad es la inversa: unas 667 raciones por hora. No llega." id="capacidad">
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 11 · Temas 7 y 9</p></div>
+<div class="rule2 draw"></div>
+<h2 class="hl ink" style="margin-bottom:28px">El frío marca el ritmo de la cocina</h2>
+<div style="display:flex; gap:72px; align-items:flex-end">
+<div>
+<div class="chart">
+<div class="ccol"><p class="cv ink" style="--i:3">30 min</p><div class="cbar up" style="--i:1; height:293px"></div></div>
+<div class="ccol"><p class="cv ink" style="--i:4">40 min</p><div class="cbar up" style="--i:2; height:391px"></div></div>
+<div class="ccol"><p class="cv ink red-t" style="--i:5">45 min</p><div class="cbar hot up" style="--i:3; height:440px"></div></div>
+<div class="ccol"><p class="cv ink" style="--i:6">35 min</p><div class="cbar up" style="--i:4; height:342px"></div></div>
+</div>
+<div class="clab"><p>Preparar</p><p>Cocinar</p><p class="red-t"><b>Abatir: cuello de botella</b></p><p>Envasar</p></div>
+</div>
+<div style="width:500px; border-left:2px solid #15110F; padding-left:36px">
+<p class="txt ink" style="--i:7; margin-bottom:22px">Tiempo de ciclo: <b>45 min</b> por lote de 500 raciones.</p>
+<p class="txt ink" style="--i:8; margin-bottom:22px">Capacidad: 60 ÷ 45 × 500 ≈ <b>667 raciones por hora</b>.</p>
+<p class="txt ink red-t" style="--i:9"><b>Necesita 1.000 por hora</b> para 80.000 platos a la semana.</p>
+</div>
+</div>
+<p class="foot">Ejemplo con tiempos supuestos: Wetaca no publica los de su nave. 80.000 platos ÷ 5 días ÷ 16 horas ≈ 1.000 por hora.</p>
+
+</section>
+<section data-document-role="page" data-label="Cada mejora destapa el siguiente cuello" data-speaker-notes="Para ganar capacidad hay que romper el cuello de botella. [Clic] Si añado un abatidor, abatir baja a 30 minutos y el cuello pasa a cocinar: 750 por hora. [Clic] Con otra marmita, el cuello pasa a envasar: 857. [Clic] Con una segunda línea de envasado llego a 1.000. [Clic] Pero cada inversión solo compensa si lo que gano vale más que lo que cuesta. Y abatir no se puede acortar por las buenas: enfriar rápido es lo que hace seguro el plato." id="romper" class="night">
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 12 · Capacidad</p></div>
+<div class="rule2 draw"></div>
+<h2 class="hl ink">Cada mejora destapa el siguiente cuello</h2>
+<p class="dek ink" style="--i:2">Raciones por hora tras cada inversión, con los tiempos supuestos de la página anterior.</p>
+<div class="stair">
+<div class="stp ink" style="--i:3"><p class="k">Hoy</p><p class="v">667</p><p class="cap">Cuello: abatir, 45 min</p></div>
+<div class="stp shown"><p class="k">+1 abatidor</p><p class="v">750</p><p class="cap">Nuevo cuello: cocinar, 40 min</p></div>
+<div class="stp shown"><p class="k">+1 marmita</p><p class="v">857</p><p class="cap">Nuevo cuello: envasar, 35 min</p></div>
+<div class="stp shown"><p class="k">+1 línea de envasado</p><p class="v" style="color:#FF5A4E">1.000</p><p class="cap">Objetivo cumplido: ciclo de 30 min</p></div>
+</div>
+<p class="txt shown" style="margin-top:44px; max-width:1400px">Cada inversión solo compensa si lo que se produce de más vale más de lo que cuesta.</p>
+
+</section>
+<section data-document-role="page" data-label="Tres mejoras con los datos que ya tiene" data-speaker-notes="Una de las tendencias del tema 5 es el uso de datos, y Wetaca tiene años de pedidos de cada cliente. Propongo tres mejoras: prever la demanda de cada plato antes del cierre para negociar compras, medir las incidencias de reparto para atacar la muda de defectos, y en los supermercados reponer con datos de venta para no volver a la sobreproducción." id="datos" class="p2">
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 13 · Propuestas</p></div>
+<div class="rule2 draw"></div>
+<h2 class="hl ink" style="margin-bottom:44px">Tres mejoras con los datos que ya tiene</h2>
+<div class="cols3">
+<div class="c3 first ink" style="--i:2"><p class="big-n">1</p><h2>Prever cada plato antes del cierre</h2><p class="txt">Con el histórico de pedidos y las valoraciones, estimar desde el lunes cuántas raciones tendrá cada plato y cerrar antes las compras.</p></div>
+<div class="c3 ink" style="--i:4"><p class="big-n">2</p><h2>Medir cada incidencia de reparto</h2><p class="txt">Registrar retrasos y entregas fallidas por zona y repartidor para saber dónde falla la logística de salida.</p></div>
+<div class="c3 ink" style="--i:6"><p class="big-n">3</p><h2>Reponer el súper con datos</h2><p class="txt">Usar las ventas de cada tienda BM para producir lo justo y que no caduquen platos en el lineal.</p></div>
+</div>
+
+</section>
+<section data-document-role="page" data-label="cierre" data-speaker-notes="Para cerrar: Wetaca demuestra que en comida la ventaja puede estar en la producción. Vende antes de cocinar, cocina por lotes en una sola nave y reparte en días fijos. Renuncia a la inmediatez y a la cercanía, y gana escala, calidad constante y muy poco desperdicio. Su reto ahora es mantener esa disciplina en los supermercados, donde tiene que producir por previsión." id="cierre" class="red" data-transition="fade">
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 14 · Conclusión</p></div>
+<div class="rule2 draw"></div>
+<div style="flex:1; display:flex; flex-direction:column; justify-content:center">
+<p class="quote ink" style="--i:1">La ventaja de Wetaca no está en la receta.</p>
+<p class="quote ink" style="--i:7; margin-top:48px; color:#15110F">Está en cocinar solo lo que ya ha vendido.</p>
+</div>
+
+</section>
+<section data-document-role="page" data-label="gracias" data-speaker-notes="Gracias. Si hay preguntas, las más probables: por qué el abatido es el cuello (porque enfriar rápido es lo que hace seguro el plato y no se acorta sin más equipos), y si el supermercado rompe el modelo (no lo rompe, pero añade una parte push que hay que gestionar con previsión)." id="gracias">
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 15 · Contraportada</p></div>
+<div class="rule2 draw"></div>
+<div style="flex:1; display:grid; grid-template-columns:1fr 620px; gap:72px; align-items:end">
+<div>
+<p class="nameplate ink" style="text-align:left; font-size:220px">Gracias</p>
+<p class="dek ink" style="--i:3; margin:20px 0 0 0">¿Preguntas? · Diego Bohorquez</p>
+</div>
+<div class="ink" style="--i:5; border-left:2px solid #15110F; padding-left:36px">
+<p class="txt" style="font-weight:800; margin-bottom:12px">Fuentes</p>
+<p class="cap">El Español (2022) · Xataka · Profesional Horeca · Pascual Profesional, entrevista a Efrén Álvarez · Escuela de Negocios UEMC · Reason Why (2026) · El Referente · OCU · Apuntes de Producción, temas 1 a 9.</p>
+</div>
+</div>
+
+</section>
+
+</body></html>

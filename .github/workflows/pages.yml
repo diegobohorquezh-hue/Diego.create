@@ -33,6 +33,7 @@ jobs:
           rsync -a --exclude '.taste-skill' --exclude 'shots' --exclude '.gitignore' v2/ _site/v2/
           cp -r el-ancla _site/el-ancla
           cp -r derechos _site/derechos
+          cp -r wetaca-produccion _site/wetaca-produccion
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
