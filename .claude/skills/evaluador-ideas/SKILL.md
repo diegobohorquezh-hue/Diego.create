@@ -268,3 +268,11 @@ C2PA de serie, DepositProof, Tapget, Tappflow… ya existían. Regla: antes de d
 "no lo he visto", haz al menos una búsqueda de competidores por idea. Si no da
 tiempo, márcala como "hipótesis sin comprobar". Las mejores ideas suelen salir de
 problemas que el usuario vive de cerca, no de pedirle a Claude que invente.
+
+### Lección: buscar competidores con las palabras del usuario y en el idioma del país
+Con "Derechos sin cobrar" afirmé que en España nadie ofrecía al ciudadano un test de ayudas.
+Existían varios: Wizbii (simulador gratuito financiado por bancos), Ayuda-Social.es,
+"Derechos" (datos.gob.es) y "Les Meves Ajudes" (Ayuntamiento de Barcelona). Fallé porque
+busqué en inglés y con términos de startup. Regla: buscar también como lo buscaría el
+usuario final, en su idioma ("simulador de ayudas", "a qué ayudas tengo derecho"), y
+nunca decir "nadie lo hace" sin al menos tres búsquedas distintas.
