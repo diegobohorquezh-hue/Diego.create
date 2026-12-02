@@ -127,6 +127,15 @@ section.night .foot{ color:var(--nightSoft); }
 .stp .v{ font-family:'Archivo Narrow', Arial, sans-serif; font-size:150px; font-weight:700; line-height:0.9; margin:0 0 14px 0; }
 .stp .k{ font-size:26px; font-weight:800; margin:0 0 8px 0; color:#FF5A4E; }
 
+/* four columns */
+.cols4{ display:grid; grid-template-columns:1fr 1fr 1fr 1fr; gap:0; }
+.cols4 .c3 h2{ font-size:52px; }
+.cols4 .big-n{ font-size:96px; }
+
+/* activity system */
+.node{ position:absolute; width:380px; box-sizing:border-box; margin:0; padding:18px 22px; background:#F4DCCA; border:3px solid #15110F; font-size:28px; font-weight:700; line-height:1.2; text-align:center; }
+.node.hub{ width:480px; padding:30px 22px; background:#C8102E; border-color:#C8102E; color:#FBEFE6; font-family:'Archivo Narrow', Arial, sans-serif; font-size:48px; }
+
 body{margin:0;background:#888}
 section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overflow:hidden;margin:0 auto 40px auto}
 *{animation:none!important}
@@ -149,18 +158,18 @@ section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overf
 </div>
 
 </section>
-<section data-document-role="page" data-label="En esta edición" data-speaker-notes="La presentación tiene cinco partes: primero la idea y la empresa; después la estrategia de operaciones con la cadena de valor, los objetivos, los trade-offs y las prioridades; luego el proceso, el tipo de producción y la muda; después la capacidad y el cuello de botella; y por último las mejoras con datos y la conclusión. A la derecha se ve la app: el cliente puede cambiar el menú hasta las 23:59 del miércoles, y ese cierre es lo que pone en marcha toda la producción." id="indice">
+<section data-document-role="page" data-label="En esta edición" data-speaker-notes="La presentación tiene cinco partes: primero la idea, la empresa y sus 4 P; después la estrategia de operaciones con la cadena de valor, el sistema de actividades, los objetivos, los trade-offs y las prioridades; luego el proceso, el tipo de producción y la muda; después la capacidad y el cuello de botella; y por último las mejoras con datos y la conclusión. A la derecha se ve la app: el cliente puede cambiar el menú hasta las 23:59 del miércoles, y ese cierre es lo que pone en marcha toda la producción." id="indice">
 <div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 2 · Índice</p></div>
 <div class="rule2 draw"></div>
 <div style="display:grid; grid-template-columns:1060px 1fr; gap:64px">
 <div>
 <h2 class="hl ink" style="margin-bottom:28px">En esta edición</h2>
 <div style="border-top:6px solid #15110F">
-<div class="rank" style="grid-template-columns:72px 1fr 150px"><p class="pos red-t">1</p><p class="nm">La idea y la empresa</p><p class="cap" style="text-align:right">Págs. 3–4</p></div>
-<div class="rank" style="grid-template-columns:72px 1fr 150px"><p class="pos red-t">2</p><p class="nm">Estrategia de operaciones: cadena de valor, objetivos, trade-offs y prioridades</p><p class="cap" style="text-align:right">Págs. 5–8</p></div>
-<div class="rank" style="grid-template-columns:72px 1fr 150px"><p class="pos red-t">3</p><p class="nm">El proceso: mapa, tipo de producción y muda</p><p class="cap" style="text-align:right">Págs. 9–11</p></div>
-<div class="rank" style="grid-template-columns:72px 1fr 150px"><p class="pos red-t">4</p><p class="nm">Capacidad y cuello de botella</p><p class="cap" style="text-align:right">Págs. 12–13</p></div>
-<div class="rank" style="grid-template-columns:72px 1fr 150px"><p class="pos red-t">5</p><p class="nm">Mejoras con datos y conclusión</p><p class="cap" style="text-align:right">Págs. 14–15</p></div>
+<div class="rank" style="grid-template-columns:72px 1fr 150px"><p class="pos red-t">1</p><p class="nm">La idea, la empresa y sus 4 P</p><p class="cap" style="text-align:right">Págs. 3–5</p></div>
+<div class="rank" style="grid-template-columns:72px 1fr 150px"><p class="pos red-t">2</p><p class="nm">Estrategia de operaciones: cadena de valor, sistema de actividades, objetivos, trade-offs y prioridades</p><p class="cap" style="text-align:right">Págs. 6–10</p></div>
+<div class="rank" style="grid-template-columns:72px 1fr 150px"><p class="pos red-t">3</p><p class="nm">El proceso: mapa, tipo de producción y muda</p><p class="cap" style="text-align:right">Págs. 11–13</p></div>
+<div class="rank" style="grid-template-columns:72px 1fr 150px"><p class="pos red-t">4</p><p class="nm">Capacidad y cuello de botella</p><p class="cap" style="text-align:right">Págs. 14–15</p></div>
+<div class="rank" style="grid-template-columns:72px 1fr 150px"><p class="pos red-t">5</p><p class="nm">Mejoras con datos y conclusión</p><p class="cap" style="text-align:right">Págs. 16–17</p></div>
 </div>
 </div>
 <div style="display:flex; flex-direction:column; justify-content:flex-end">
@@ -200,8 +209,21 @@ section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overf
 <p class="foot">Fuentes: El Español (2022), Xataka, Profesional Horeca, Escuela de Negocios UEMC, Reason Why (2026).</p>
 
 </section>
+<section data-document-role="page" data-label="Las 4 P de su sistema de producción" data-speaker-notes="Según los temas 1 y 2, el sistema de producción planifica las 4 P. En Wetaca, las personas son los chefs que diseñan la carta y el equipo de cocina y envasado, con recetas estandarizadas. La planta es una sola nave en Villaverde. Las partes son los ingredientes, que se compran después del cierre, y los envases y el material de frío. Y los procesos van de preparar a repartir. Es un sistema: si el proveedor falla o el reparto se retrasa, falla todo." id="cuatrop" class="p2">
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 5 · Temas 1 y 2</p></div>
+<div class="rule2 draw"></div>
+<h2 class="hl ink">Las 4 P de su sistema de producción</h2>
+<p class="dek ink" style="--i:2">Personas, plantas, partes y procesos: todo depende de todo, también de compras y del reparto.</p>
+<div class="cols4">
+<div class="c3 first ink" style="--i:3"><p class="big-n">P</p><h2>Personas</h2><p class="txt">Chefs que diseñan la carta y un equipo de cocina, envasado y atención al cliente (unas 90 personas en 2022). Tareas repetitivas con recetas estandarizadas.</p></div>
+<div class="c3 ink" style="--i:4"><p class="big-n">P</p><h2>Plantas</h2><p class="txt">Una sola nave de 3.500 m² en Villaverde, diseñada desde cero, que sirve a toda la Península.</p></div>
+<div class="c3 ink" style="--i:5"><p class="big-n">P</p><h2>Partes</h2><p class="txt">Ingredientes frescos comprados después del cierre de carta, más envases, etiquetas, cajas y material de frío.</p></div>
+<div class="c3 ink" style="--i:6"><p class="big-n">P</p><h2>Procesos</h2><p class="txt">Preparar, cocinar por lotes, abatir, envasar, montar el pedido y repartir en franjas.</p></div>
+</div>
+
+</section>
 <section data-document-role="page" data-label="La ventaja está en comprar y cocinar solo lo vendido" data-speaker-notes="Con la cadena de valor de Porter se ve dónde gana Wetaca. El reparto o el marketing los puede copiar cualquiera. Lo difícil de copiar son las dos primeras: comprar solo lo que ya está vendido y cocinarlo en grandes lotes con recetas estandarizadas. Por eso van en negro." id="cadena" class="p2">
-<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 5 · Tema 3</p></div>
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 6 · Tema 3</p></div>
 <div class="rule2 draw"></div>
 <h2 class="hl ink">La ventaja está en comprar y cocinar solo lo vendido</h2>
 <p class="dek ink" style="--i:2">Cadena de valor de Porter. Las dos primeras actividades son las difíciles de copiar.</p>
@@ -215,8 +237,34 @@ section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overf
 <p class="txt ink" style="--i:6; margin-top:28px"><b>Soporte:</b> tecnología de pedidos y planificación, compras, chefs que diseñan la carta y recursos humanos.</p>
 
 </section>
+<section data-document-role="page" data-label="Un sistema de actividades difícil de copiar" data-speaker-notes="En el tema 3 vimos que la ventaja no está en una actividad, sino en cómo encajan todas, como en Southwest o Zara. En Wetaca todo gira alrededor de vender antes de cocinar. La carta cerrada y la suscripción dan la demanda por adelantado; eso permite comprar justo y cocinar por lotes en una sola nave; el envasado fresco obliga a repartir rápido y el reparto en franjas lo hace barato; y la carta rotativa mantiene a los suscriptores. Un competidor puede copiar los táperes, pero no el sistema entero a la vez." id="sistema">
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 7 · Tema 3</p></div>
+<div class="rule2 draw"></div>
+<h2 class="hl ink" style="margin-bottom:12px">Un sistema de actividades difícil de copiar</h2>
+<p class="dek ink" style="--i:2; margin-bottom:28px">Como en Southwest o Zara, cada actividad refuerza a las demás: copiar una sola no sirve.</p>
+<div class="ink" style="--i:3; position:relative; width:1664px; height:560px">
+<svg width="1664" height="560" viewBox="0 0 1664 560" aria-label="Conexiones entre actividades" style="position:absolute; left:0; top:0">
+<g stroke="#15110F" stroke-width="3" fill="none">
+<path d="M832 280 L190 45"/><path d="M832 280 L832 45"/><path d="M832 280 L1474 45"/>
+<path d="M832 280 L190 515"/><path d="M832 280 L832 515"/><path d="M832 280 L1474 515"/>
+</g>
+<g stroke="#5B3A2C" stroke-width="2" stroke-dasharray="8 8" fill="none">
+<path d="M190 45 L832 45"/><path d="M832 45 L1474 45"/><path d="M190 45 L190 515"/>
+<path d="M190 515 L832 515"/><path d="M832 515 L1474 515"/><path d="M1474 45 L1474 515"/>
+</g>
+</svg>
+<p class="node" style="left:0; top:0">Carta cerrada: cambios hasta el miércoles 23:59</p>
+<p class="node" style="left:642px; top:0">Suscripción que repite el pedido sola</p>
+<p class="node" style="left:1284px; top:0">40 platos que rotan cada semana</p>
+<p class="node hub" style="left:592px; top:225px">Vender antes de cocinar</p>
+<p class="node" style="left:0; top:470px">Compras y cocina por lotes en una sola nave</p>
+<p class="node" style="left:642px; top:470px">Abatido y envasado: fresco 8 días</p>
+<p class="node" style="left:1284px; top:470px">Reparto agrupado en franjas fijas</p>
+</div>
+
+</section>
 <section data-document-role="page" data-label="La calidad manda; el coste va detrás" data-speaker-notes="De los cinco objetivos de producción, el que manda es la calidad: promete comida de chef y no puede fallar en seguridad alimentaria. Después vienen flexibilidad, por la carta rotativa, y plazo de entrega entendido como fiabilidad: llegar el día y en la franja prometidos. El orden es mi valoración a partir de lo que la empresa comunica." id="objetivos">
-<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 6 · Tema 4</p></div>
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 8 · Tema 4</p></div>
 <div class="rule2 draw"></div>
 <h2 class="hl ink">La calidad manda; el coste va detrás</h2>
 <p class="dek ink" style="--i:2">Los cinco objetivos de producción, ordenados por el peso que les da Wetaca (valoración propia).</p>
@@ -230,7 +278,7 @@ section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overf
 
 </section>
 <section data-document-role="page" data-label="Lo que Wetaca decide no ser" data-speaker-notes="Cada clic es una renuncia. La carta cerrada le quita a quien decide a última hora, pero le dice con días de antelación qué cocinar. El reparto programado no compite en rapidez, pero agrupa pedidos y abarata el envío. Una sola cocina le da escala y control de calidad a cambio de más kilómetros. Y lo fresco sabe más a casero, pero obliga a cocinar y repartir muy rápido." id="tradeoffs" class="p2">
-<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 7 · Tema 5</p></div>
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 9 · Tema 5</p></div>
 <div class="rule2 draw"></div>
 <h2 class="hl ink">Lo que Wetaca decide no ser</h2>
 <p class="dek ink" style="--i:2">Trade-offs: no se puede ser el mejor en todo (Skinner).</p>
@@ -248,7 +296,7 @@ section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overf
 
 </section>
 <section data-document-role="page" data-label="Lo mínimo para entrar y lo que hace que te elijan" data-speaker-notes="Los qualifiers son lo mínimo: si un táper llega mal o tarde, da igual lo rico que esté. Los winners son por lo que la gente elige Wetaca: la variedad, el sabor casero y no tener que pensar qué comer. Y el cono de arena explica el orden en que lo construyó: primero calidad, luego entrega fiable, luego flexibilidad y al final coste, gracias a la escala. Funciona: quien se queda hace con Wetaca el 40 % de sus comidas calientes." id="winners">
-<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 8 · Tema 5</p></div>
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 10 · Tema 5</p></div>
 <div class="rule2 draw"></div>
 <h2 class="hl ink" style="margin-bottom:40px">Lo mínimo para entrar y lo que hace que te elijan</h2>
 <div style="display:grid; grid-template-columns:1fr 1fr 560px; gap:0">
@@ -277,7 +325,7 @@ section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overf
 
 </section>
 <section data-document-role="page" data-label="Así viaja un táper: la información va por delante" data-speaker-notes="Este es el mapa con la notación de clase, en tres franjas. Arriba, en discontinua, la información: hasta el cierre del miércoles no se compra ni se cocina nada de esa semana. En medio, la cocina: preparar, cocinar por lotes, abatir y envasar, con inventario de materia prima y de producto en curso. Abajo, la salida: control, cámara fría, montaje del pedido y reparto. Lo que sobra se dona. El orden interno de la nave es una reconstrucción a partir de lo público." id="mapa" class="p2">
-<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 9 · Tema 6</p></div>
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 11 · Tema 6</p></div>
 <div class="rule2 draw"></div>
 <h2 class="hl ink" style="margin-bottom:12px">Así viaja un táper: la información va por delante</h2>
 <p class="dek ink" style="--i:2; margin-bottom:24px">Mapa del proceso. Línea discontinua: información. Triángulo: inventario.</p>
@@ -308,7 +356,7 @@ section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overf
 
 </section>
 <section data-document-role="page" data-label="Cocina por lotes, con lógica Just in Time" data-speaker-notes="En el espectro de procesos, Wetaca es producción por lotes: cada plato se cocina en grandes cantidades y entre uno y otro hay que cambiar receta y limpiar, que es el tiempo de configuración. Pero funciona con la lógica del Just in Time: es pull, la demanda tira. [Clic] El reto nuevo es el supermercado. Ahí no hay pedido previo, así que esa parte es push, y le vuelven los problemas que el modelo online había evitado." id="tipo">
-<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 10 · Temas 6, 7 y 8</p></div>
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 12 · Temas 6, 7 y 8</p></div>
 <div class="rule2 draw"></div>
 <h2 class="hl ink">Cocina por lotes, con lógica Just in Time</h2>
 <div class="scale ink" style="--i:2">
@@ -326,7 +374,7 @@ section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overf
 
 </section>
 <section data-document-role="page" data-label="El desperdicio que evita y el que le queda" data-speaker-notes="El Just in Time busca eliminar la muda. Wetaca elimina bien la sobreproducción y el inventario porque cocina lo vendido y dona lo que sobra. Donde le queda más desperdicio, en rojo, es en el transporte, por tener una sola cocina para toda la Península, y en los defectos de entrega: en la OCU hay reclamaciones por retrasos y pedidos que no llegan." id="muda" class="p2">
-<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 11 · Tema 8</p></div>
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 13 · Tema 8</p></div>
 <div class="rule2 draw"></div>
 <h2 class="hl ink" style="margin-bottom:36px">El desperdicio que evita y el que le queda</h2>
 <table class="listing ink" style="--i:2">
@@ -340,7 +388,7 @@ section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overf
 
 </section>
 <section data-document-role="page" data-label="El frío marca el ritmo de la cocina" data-speaker-notes="Wetaca no publica sus tiempos, así que hago un ejemplo con datos supuestos. Si hace 80.000 platos en cinco días y dos turnos, necesita unos 1.000 por hora. Con un lote de 500 raciones, la tarea más lenta es abatir, enfriar rápido, con 45 minutos. Ese es el cuello de botella y marca el tiempo de ciclo. La capacidad es la inversa: unas 667 raciones por hora. No llega." id="capacidad">
-<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 12 · Temas 7 y 9</p></div>
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 14 · Temas 7 y 9</p></div>
 <div class="rule2 draw"></div>
 <h2 class="hl ink" style="margin-bottom:28px">El frío marca el ritmo de la cocina</h2>
 <div style="display:flex; gap:72px; align-items:flex-end">
@@ -363,7 +411,7 @@ section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overf
 
 </section>
 <section data-document-role="page" data-label="Cada mejora destapa el siguiente cuello" data-speaker-notes="Para ganar capacidad hay que romper el cuello de botella. [Clic] Si añado un abatidor, abatir baja a 30 minutos y el cuello pasa a cocinar: 750 por hora. [Clic] Con otra marmita, el cuello pasa a envasar: 857. [Clic] Con una segunda línea de envasado llego a 1.000. [Clic] Pero cada inversión solo compensa si lo que gano vale más que lo que cuesta. Y abatir no se puede acortar por las buenas: enfriar rápido es lo que hace seguro el plato." id="romper" class="night">
-<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 13 · Capacidad</p></div>
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 15 · Capacidad</p></div>
 <div class="rule2 draw"></div>
 <h2 class="hl ink">Cada mejora destapa el siguiente cuello</h2>
 <p class="dek ink" style="--i:2">Raciones por hora tras cada inversión, con los tiempos supuestos de la página anterior.</p>
@@ -377,7 +425,7 @@ section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overf
 
 </section>
 <section data-document-role="page" data-label="Tres mejoras con los datos que ya tiene" data-speaker-notes="Una de las tendencias del tema 5 es el uso de datos, y Wetaca tiene años de pedidos de cada cliente. Propongo tres mejoras: prever la demanda de cada plato antes del cierre para negociar compras, medir las incidencias de reparto para atacar la muda de defectos, y en los supermercados reponer con datos de venta para no volver a la sobreproducción." id="datos" class="p2">
-<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 14 · Propuestas</p></div>
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 16 · Propuestas</p></div>
 <div class="rule2 draw"></div>
 <h2 class="hl ink" style="margin-bottom:44px">Tres mejoras con los datos que ya tiene</h2>
 <div class="cols3">
@@ -388,7 +436,7 @@ section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overf
 
 </section>
 <section data-document-role="page" data-label="cierre" data-speaker-notes="Para cerrar: Wetaca demuestra que en comida la ventaja puede estar en la producción. Vende antes de cocinar, cocina por lotes en una sola nave y reparte en días fijos. Renuncia a la inmediatez y a la cercanía, y gana escala, calidad constante y muy poco desperdicio. Su reto ahora es mantener esa disciplina en los supermercados, donde tiene que producir por previsión." id="cierre" class="red" data-transition="fade">
-<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 15 · Conclusión</p></div>
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 17 · Conclusión</p></div>
 <div class="rule2 draw"></div>
 <div style="flex:1; display:flex; flex-direction:column; justify-content:center">
 <p class="quote ink" style="--i:1">La ventaja de Wetaca no está en la receta.</p>
@@ -397,7 +445,7 @@ section{width:1920px;height:1080px;box-sizing:border-box;position:relative;overf
 
 </section>
 <section data-document-role="page" data-label="gracias" data-speaker-notes="Gracias. Si hay preguntas, las más probables: por qué el abatido es el cuello (porque enfriar rápido es lo que hace seguro el plato y no se acorta sin más equipos), y si el supermercado rompe el modelo (no lo rompe, pero añade una parte push que hay que gestionar con previsión)." id="gracias">
-<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 16 · Contraportada</p></div>
+<div class="folio"><p>Wetaca · Edición especial de Producción</p><p>Pág. 18 · Contraportada</p></div>
 <div class="rule2 draw"></div>
 <div style="flex:1; display:grid; grid-template-columns:1fr 620px; gap:72px; align-items:end">
 <div>
